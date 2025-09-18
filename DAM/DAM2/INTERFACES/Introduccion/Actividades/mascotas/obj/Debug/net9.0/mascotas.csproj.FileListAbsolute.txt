@@ -1,0 +1,14 @@
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\bin\Debug\net9.0\mascotas.exe
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\bin\Debug\net9.0\mascotas.deps.json
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\bin\Debug\net9.0\mascotas.runtimeconfig.json
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\bin\Debug\net9.0\mascotas.dll
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\bin\Debug\net9.0\mascotas.pdb
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\mascotas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\mascotas.AssemblyInfoInputs.cache
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\mascotas.AssemblyInfo.cs
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\mascotas.csproj.CoreCompileInputs.cache
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\mascotas.dll
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\refint\mascotas.dll
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\mascotas.pdb
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\mascotas.genruntimeconfig.cache
+C:\Users\tomsifga\OneDrive - gregoriofer.com\DAM\DAM\DAM\DAM2\INTERFACES\Introduccion\Actividades\mascotas\obj\Debug\net9.0\ref\mascotas.dll
